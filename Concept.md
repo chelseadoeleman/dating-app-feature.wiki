@@ -1,4 +1,4 @@
-* I created a dating application for dog owners, who want to go on a date with other dog owners. The purpose is to go on a walk together with your dogs! As a date idea obviously ;). Why match based on dogs? Well you probably know the saying that "pets look like their owner", whether that's true or not is up to you. *
+*I created a dating application for dog owners, who want to go on a date with other dog owners. The purpose is to go on a walk together with your dogs! As a date idea obviously ;). Why match based on dogs? Well you probably know the saying that "pets look like their owner", whether that's true or not is up to you.*
 
 In the application you are able to browse through your potential matches. When you've both liked each other you are able to chat with one another or plan your date, which is going on a walk together so you don't have to fuss about coming up with your own idea. If you don't have the inspiration for that at that moment. 
 

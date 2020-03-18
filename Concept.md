@@ -3,5 +3,5 @@
 In the application you are able to browse through your potential matches. When you've both liked each other you are able to chat with one another or plan your date, which is going on a walk together so you don't have to fuss about coming up with your own idea. If you don't have the inspiration for that at that moment. 
 
 ## Styleguide 
-My styleguide is pretty simple to not lead away from the dogs. I used Mint Blue and Rose Orange as my base colors. Rose Orange is a very energetic and vibrant color. It can also come across as a healthy and romantic color, because of its pinky hues. Directly across from Rose Orange you come across more green and blue colors, that's why I chose for Mint Blue. It's very contrasting which I like. Mint Blue can be seen as a very soothing color and maybe creates even a little trust. 
+My styleguide is pretty simple to not lead away from the dogs. I used Mint Blue and Red Orange as my base colors. Red Orange is a very energetic and vibrant color. It can also come across as a healthy and romantic color, because of its pinky hues. Directly across from Red Orange you come across more green and blue colors, that's why I chose for Mint Blue. It's very contrasting which I like. Mint Blue can be seen as a very soothing color and maybe creates even a little trust. 
 

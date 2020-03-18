@@ -20,7 +20,7 @@
 * Short Detail page.
 * Feed where they keep you up to date with everyones latest changes to their profile.
 
-# Conclusion
+## Conclusion
 There are many different concepts out there, but it's hard to tell which works best. I do think it's harder to create fake profiles through an invite for a dating app, so dating can be taken more seriously. This is based on the concept tho since I haven't had the opportunity to try it out. 
 
 Each menu includes messages and the ability to browse through profiles. Most of the time you have to click on a match and are able to view a more detailed page to get to know a little more about them. However you can also go for a fast like or swipe. Every concept has something unique to them, so I guess it's up to the user to find out what works best for them. 

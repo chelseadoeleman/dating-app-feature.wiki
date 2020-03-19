@@ -6,4 +6,5 @@ For this project I we had to create a Job Story unique to a dating website. Befo
 * [2. Job story](https://github.com/chelseadoeleman/dating-app-feature/wiki/2.-Job-Story)
 * [3. Concept](https://github.com/chelseadoeleman/dating-app-feature/wiki/3.-Concept)
 * [4. Code](https://github.com/chelseadoeleman/dating-app-feature/wiki/4.-Code)
-* [5. Resources](https://github.com/chelseadoeleman/dating-app-feature/wiki/5.-Resources)
+* [5. Resources](https://github.com/chelseadoeleman/dating-app-feature/wiki/5.-Feedback)
+* [6. Resources](https://github.com/chelseadoeleman/dating-app-feature/wiki/6.-Resources)

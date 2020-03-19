@@ -11,6 +11,10 @@
 * [MongoDB](https://www.mongodb.com/)
 * [Nodemon](https://nodemon.io/)
    * This devDependency package just saves you a lot of time during development. 
+
+Something I didn't get into was [mongoose](https://www.npmjs.com/package/mongoose) this is a package I want to try out in the future to set up my database.
+
+## Linters
 * Babel-eslint
 * Eslint
 * Eslint-config-wesbos
@@ -22,14 +26,9 @@
 * Prettier
   * Used these packages after following [Wesbos](https://github.com/wesbos/eslint-config-wesbos) tutorial on linting. The only thing I changed was using "semi": false, because I don't like to use semicolons at the end of my script. 
 
-Something I didn't get into was [mongoose](https://www.npmjs.com/package/mongoose) this is a package I want to try out in the future to set up my database.
-
-## Linters
-
 ## Template engine
 
-### EJS
-
+**EJS**
 I chose EJS as an templating engine, because I'm most familiar with it. EJS let's you render HTML with Javascript templates. It's quite easy to implement and has the ability to work component based using the ```<%- includes %>``` function. Here is some example code from my application.
 
 ```js
